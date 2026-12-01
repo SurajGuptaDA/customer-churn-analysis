@@ -1,0 +1,27 @@
+{
+  "name": "churn-dashboard",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "homepage": "https://SurajGuptaDA.github.io/customer-churn-analysis",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
+  },
+  "dependencies": {
+    "papaparse": "^5.4.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^7.18.7",
+    "recharts": "^2.12.7",
+    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.7.0",
+    "gh-pages": "^6.1.1",
+    "vite": "^7.3.8"
+  }
+}
